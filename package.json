@@ -17,7 +17,7 @@
   ],
   "scripts": {
     "dev": "nuxt dev",
-    "build": "nuxt build",
+    "build": "nuxt build --spa",
     "start": "nuxt start",
     "dev-spa": "nuxt dev --spa",
     "build-spa": "nuxt build --spa",
